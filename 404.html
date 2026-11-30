@@ -40,7 +40,7 @@
 </main>
 <script>
 (function(){var n=25,el=document.getElementById('sec'),cd=document.getElementById('cd'),t;
-function stop(){clearInterval(t);if(cd)cd.textContent='Take your time. The button above takes you there.';['scroll','click','keydown','touchstart'].forEach(function(e){removeEventListener(e,stop)});}
+function stop(){clearInterval(t);if(cd)cd.textContent='Take your time. The button below takes you there.';['scroll','click','keydown','touchstart'].forEach(function(e){removeEventListener(e,stop)});}
 t=setInterval(function(){n--;if(el)el.textContent=n;if(n<=0){clearInterval(t);location.href='https://fslstats.com/';}},1000);
 ['scroll','click','keydown','touchstart'].forEach(function(e){addEventListener(e,stop,{passive:true})});})();
 </script>
